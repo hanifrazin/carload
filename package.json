@@ -1,0 +1,21 @@
+{
+  "name": "carload-postman-audit",
+  "version": "1.0.0",
+  "description": "Postman collection audit trail generator with Excel report",
+  "main": "index.js",
+  "scripts": {
+    "audit": "node index.js",
+    "test": "echo \"No tests specified\""
+  },
+  "keywords": ["postman", "newman", "audit", "excel", "report"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "newman": "^6.2.1",
+    "postman-collection": "^4.2.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
